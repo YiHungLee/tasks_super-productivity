@@ -155,7 +155,7 @@
     "uuidv7": "^1.1.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^21.0.5",
+    "@angular-devkit/build-angular": "^21.1.1",
     "@angular-eslint/builder": "^21.1.0",
     "@angular-eslint/eslint-plugin": "^21.1.0",
     "@angular-eslint/eslint-plugin-template": "^21.1.0",
